@@ -5,7 +5,18 @@ The Allwize Shield is an Arduino-compatible shield based on the RadioCrafts RC17
 ## Components
 
 ![RC1701HP radio module](images/component_radio.jpg)
+![Serial selector](images/component_serial_selector.jpg)
+![Arduino header](images/component_arduino_header.jpg)
+![Raspberry Pi header](images/component_rpi_header.jpg)
+![Grove connectors](images/component_grove.jpg)
+![Power selector](images/component_power_selector.jpg)
+![Prototyping area](images/component_prototyping.jpg)
+![SMA antenna connector](images/component_sma.jpg)
+![MCP9701 temperature sensor](images/component_tmp.jpg)
 
 ## Usage
+
+![Hardware serial](images/serial_hard.jpg)
+![Software serial](images/serial_soft.jpg)
 
 ## Supported host boards
