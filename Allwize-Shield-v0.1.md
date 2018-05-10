@@ -25,7 +25,7 @@ The Allwize Shield is an Arduino-compatible shield based on the RadioCrafts RC17
 
 ## Supported boards
 
-| Board | PLatform | Debug | Radio | Notes |
+| Board | Platform | Debug | Radio | Notes |
 | --- | --- | --- | --- | --- |
 |Arduino Uno|AVR|Serial|SoftwareSerial|R7 & R8 needed for I2C|
 |Arduino Leonardo|AVR|Serial|HardwareSerial (Serial1)||
