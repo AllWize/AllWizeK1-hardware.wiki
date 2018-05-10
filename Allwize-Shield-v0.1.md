@@ -20,3 +20,15 @@ The Allwize Shield is an Arduino-compatible shield based on the RadioCrafts RC17
 ![Software serial](images/serial_soft.jpg)
 
 ## Supported host boards
+
+| Board | Debug | Radio | Notes |
+| --- | --- | --- | --- |
+|Arduino Uno|Serial|SoftwareSerial|R7 & R8 needed for I2C|
+|Arduino Leonardo|Serial|HardwareSerial (Serial1)||
+|Arduino Zero|SerialUSB|HardwareSerial (Serial1)||
+|Arduino MKRZero|SerialUSB|HardwareSerial (Serial1)||
+|Arduino M0|SerialUSB|HardwareSerial (Serial1)||
+|Arduino M0 Pro|SerialUSB|HardwareSerial (Serial1)|See note below|
+|Wemos D1 (ESP8266)|Serial|SoftwareSerial||
+
+**Arduino M0 Pro**: Use the Native USB port to flash this board. If a "port is busy" message shows up in a Linux host try uninstalling the Modem Manager daemon (`apt purge modemamanger`)
