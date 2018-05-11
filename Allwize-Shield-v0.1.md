@@ -1,4 +1,4 @@
-# Allwize Shield
+# Allwize Shield v0.1
 
 The Allwize Shield is an Arduino-compatible shield based on the RadioCrafts RC17001HP module. It also has a 40-pin connector compatible with Raspberry Pi latest modules.
 
@@ -9,13 +9,13 @@ The Allwize Shield is an Arduino-compatible shield based on the RadioCrafts RC17
 
 ## Components
 
-The radio module in the Allwize Shield is a RadioCrafts RC1701HP-XXX. The module version available at the usual suppliers comes flashed with a Wireles-MBUS4 compatible firmware. Whilst the one in the Allwize Shield sports a revisited version that aims to fully support the Wize protocol.
+The radio module in the Allwize Shield is a RadioCrafts RC1701HP-XXX. The module version available at the usual suppliers comes flashed with a Wireles-MBUS4 compatible firmware. Whilst the one in the Allwize Shield v0.1 sports a revisited version that aims to fully support the Wize protocol.
 
 The module is powered with 3V3 and has a UART port, a couple of GPIOs to drive status LEDs, a RESET and a CONFIG pins.
 
 ![RC1701HP radio module](images/component_radio.jpg)
 
-The Allwize Shield is meant to be compatible with a range of boards with the Arduino UNO form factor. But each host board has it's own capabilities. In particular the option to have more than one hardware serial port is key to be able to both communicate to the radio module and have serial output available (for debugging, data transfer,...).
+The Allwize Shield v0.1 is meant to be compatible with a range of boards with the Arduino UNO form factor. But each host board has it's own capabilities. In particular the option to have more than one hardware serial port is key to be able to both communicate to the radio module and have serial output available (for debugging, data transfer,...).
 
 This is why we have added a serial selector header to the board so the user can select what GPIOs will be connected to the radio RX/TX lines. The user can select them to be pins 0 & 1 (usually first hardware serial port on most boards) or 8 & 9 and use a user-defined USRAT (SAMD boards) or SoftwareSerial library (for Arduino UNO). Check the [serial port selection](#serial-port-selection) section below for more info.
 
@@ -37,7 +37,7 @@ To be able to use the I2C grove connector with an Arduino UNO board you have to 
 ![Grove connectors](images/component_grove.jpg)
 ![UNO I2C compatibility](images/component_uno_i2c.jpg)
 
-The Allwize Shield also has an onboard MCP9701 temperature sensor, so you can start reporting environment data right from the start.
+The Allwize Shield v0.1 also has an onboard MCP9701 temperature sensor, so you can start reporting environment data right from the start.
 
 ![MCP9701 temperature sensor](images/component_tmp.jpg)
 
