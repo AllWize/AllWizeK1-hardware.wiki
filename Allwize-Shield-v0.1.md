@@ -3,22 +3,55 @@
 The Allwize Shield is an Arduino-compatible shield based on the RadioCrafts RC17001HP module. It also has a 40-pin connector compatible with Raspberry Pi latest modules.
 
 * [Components](#components)
-* [Usage](#usage)
+* [Connections](#connections)
+* [Serial port selection](#serial-port-selection)
 * [Supported boards](#supported-boards)
 
 ## Components
 
+The radio module in the Allwize Shield is a RadioCrafts RC1701HP-XXX. The module version available at the usual suppliers comes flashed with a Wireles-MBUS4 compatible firmware. Whilst the one in the Allwize Shield sports a revisited version that aims to fully support the Wize protocol.
+
+The module is powered with 3V3 and has a UART port, a couple of GPIOs to drive status LEDs, a RESET and a CONFIG pins.
+
 ![RC1701HP radio module](images/component_radio.jpg)
+
+The Allwize Shield is meant to be compatible with a range of boards with the Arduino UNO form factor. But each host board has it's own capabilities. In particular the option to have more than one hardware serial port is key to be able to both communicate to the radio module and have serial output available (for debugging, data transfer,...).
+
+This is why we have added a serial selector header to the board so the user can select what GPIOs will be connected to the radio RX/TX lines. The user can select them to be pins 0 & 1 (usually first hardware serial port on most boards) or 8 & 9 and use a user-defined USRAT (SAMD boards) or SoftwareSerial library (for Arduino UNO). Check the [serial port selection](#serial-port-selection) section below for more info.
+
 ![Serial selector](images/component_serial_selector.jpg)
+
+Of course, the board has an Arduino header. We have added a second row of holes to be able to do your own mods to the shield and use the prototyping zone to add custom components. See the table at the [connections](#connections) section for a full list of used pins.
+
 ![Arduino header](images/component_arduino_header.jpg)
-![Raspberry Pi header](images/component_rpi_header.jpg)
-![Grove connectors](images/component_grove.jpg)
-![Power selector](images/component_power_selector.jpg)
 ![Prototyping area](images/component_prototyping.jpg)
-![SMA antenna connector](images/component_sma.jpg)
+
+The board also has a 40-pin header compatible with the latest Raspberry Pi boards. See the table at the [connections](#connections) section for a full list of used pins.
+
+![Raspberry Pi header](images/component_rpi_header.jpg)
+
+We have added 3 grove connectors to the board to use them with the plethora of grove sensors and actuator available. These connectors are specialized (from left to right in the image below): I2C, Analog & Digital. See the table at the [connections](#connections) section for a full list of used pins.
+
+To be able to use the I2C grove connector with an Arduino UNO board you have to add two 0Ohm resistors (or a solder jumper) to pads R7 and R8.
+
+![Grove connectors](images/component_grove.jpg)
+![UNO I2C compatibility](images/component_uno_i2c.jpg)
+
+The Allwize Shield also has an onboard MCP9701 temperature sensor, so you can start reporting environment data right from the start.
+
 ![MCP9701 temperature sensor](images/component_tmp.jpg)
 
-## Usage
+The grove connectors can be powered either with 5V or 3V3. The J6 header allows you to select what voltage to use. Based on the image below, placing a jumper between the middle pin and the top pin will power the grove lines with 3V3. Placing it betweem the middle pin and the bottom pin selects the 5V option. **Please note** your host board digital and analog inputs must be 5V tolerant if you power your sensors with 5V. 
+
+![Power selector](images/component_power_selector.jpg)
+
+The antenna connector in the Allwize Shield v0.1 is a SMA connector. There are few 90 degrees 169MHz antennas available in the market (be have just spotted 1 model) so it is meant to place a straight antenna on top of the shield. This means the shield must be a "top shield".
+
+![SMA antenna connector](images/component_sma.jpg)
+
+## Connections
+
+## Serial port selection
 
 ![Hardware serial](images/serial_hard.jpg)
 ![Software serial](images/serial_soft.jpg)
