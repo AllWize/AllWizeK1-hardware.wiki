@@ -51,6 +51,19 @@ The antenna connector in the Allwize Shield v0.1 is a SMA connector. There are f
 
 ## Connections
 
+|Component|Arduino pins|Raspberry PI connector|Notes|
+|---|---|---|---|
+|Radio module RX|0 (RX) / 8|10 (GPIO15)||
+|Radio module TX|1 (TX) / 9|8 (GPIO14)||
+|Radio module RESET|7|7 (GPIO04)||
+|Radio module DC|||Specific header J13|
+|Radio module DD|||Specific header J13|
+|Radio module RF|||50Z to SMA|
+|Temperature sensor|A2||MCP9701|
+|Grove I2C|SDA / SCL or A4 / A5 (with 0 Ohm pads)|3 (GPIO2) / 5 (GPIO3)|On board pull-ups R5 & R6|
+|Grove Digital|5 / 6|11 (GPIO17) / 12 (GPIO18)||
+|Grove Analog|A0 / A1|||
+
 ## Serial port selection
 
 ![Hardware serial](images/serial_hard.jpg)
