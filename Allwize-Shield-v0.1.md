@@ -30,7 +30,7 @@ The board also has a 40-pin header compatible with the latest Raspberry Pi board
 
 ![Raspberry Pi header](images/component_rpi_header.jpg)
 
-We have added 3 grove connectors to the board to use them with the plethora of grove sensors and actuator available. These connectors are specialized (from left to right in the image below): I2C, Analog & Digital. See the table at the [connections](#connections) section for a full list of used pins.
+We have added 3 Grove (TM) connectors to the board to use them with the plethora of Grove sensors and actuators available. These connectors are specialized (from left to right in the image below): I2C, Analog & Digital. See the table at the [connections](#connections) section for a full list of used pins.
 
 To be able to use the I2C grove connector with an Arduino UNO board you have to add two 0Ohm resistors (or a solder jumper) to pads R7 and R8.
 
