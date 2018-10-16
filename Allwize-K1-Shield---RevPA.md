@@ -7,13 +7,13 @@ The Allwize K1 Shield is an Arduino-compatible shield based on the RadioCrafts R
 
 ## Components
 
-The radio module in the Allwize K1 Shield is a RadioCrafts RC1701HP-XXX. The module version available at the usual suppliers comes flashed with a Wireles-MBUS4 compatible firmware. Whilst the one in the Allwize K1 Shield v0.1 sports a revisited version that aims to fully support the Wize protocol.
+The radio module in the Allwize K1 Shield is a RadioCrafts RC1701HP-XXX. The module version available at the usual suppliers comes flashed with a Wireless-MBUS4 compatible firmware. Whilst the one in the Allwize K1 Shield v0.1 sports a revisited version that aims to fully support the Wize protocol.
 
 The module is powered with 3V3 and has a UART port, a couple of GPIOs to drive status LEDs, a RESET and a CONFIG pins.
 
 ![RC1701HP radio module](images/pa/component_radio.jpg)
 
-The Allwize K1 Shield v0.1 is meant to be compatible with a range of boards with the Arduino UNO form factor. But each host board has it's own capabilities. In particular the option to have more than one hardware serial port is key to be able to both communicate to the radio module and have serial output available (for debugging, data transfer,...).
+The Allwize K1 Shield v0.1 is meant to be compatible with a range of boards with the Arduino UNO form factor. But each host board has its own capabilities. In particular, the option to have more than one hardware serial port is key to be able to both communicate to the radio module and have serial output available (for debugging, data transfer,...).
 
 This is why we have added a serial selector header to the board so the user can select what GPIOs will be connected to the radio RX/TX lines. The user can select them to be pins 0 & 1 (usually first hardware serial port on most boards) or 8 & 9 and use a user-defined USRAT (SAMD boards) or SoftwareSerial library (for Arduino UNO). Check the [serial port selection](#serial-port-selection) section below for more info.
 
@@ -39,11 +39,11 @@ The Allwize K1 Shield v0.1 also has an onboard MCP9701 temperature sensor, so yo
 
 ![MCP9701 temperature sensor](images/pa/component_tmp.jpg)
 
-The grove connectors can be powered either with 5V or 3V3. The J6 header allows you to select what voltage to use. Based on the image below, placing a jumper between the middle pin and the top pin will power the grove lines with 3V3. Placing it betweem the middle pin and the bottom pin selects the 5V option. **Please note** your host board digital and analog inputs must be 5V tolerant if you power your sensors with 5V.
+The grove connectors can be powered either with 5V or 3V3. The J6 header allows you to select what voltage to use. Based on the image below, placing a jumper between the middle pin and the top pin will power the grove lines with 3V3. Placing it between the middle pin and the bottom pin selects the 5V option. **Please note** your host board digital and analog inputs must be 5V tolerant if you power your sensors with 5V.
 
 ![Power selector](images/pa/component_power_selector.jpg)
 
-The antenna connector in the Allwize K1 Shield v0.1 is a SMA connector. There are few 90 degrees 169MHz antennas available in the market (be have just spotted 1 model) so it is meant to place a straight antenna on top of the shield. This means the shield must be a "top shield".
+The antenna connector in the Allwize K1 Shield v0.1 is an SMA connector. There are few 90 degrees 169MHz antennas available in the market (we have just spotted 1 model) so it is meant to place a straight antenna on top of the shield. This means the shield must be a "top shield".
 
 ![SMA antenna connector](images/pa/component_sma.jpg)
 
