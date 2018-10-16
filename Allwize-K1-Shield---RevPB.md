@@ -45,8 +45,8 @@ The antenna connector in the Allwize K1 Shield RevPB is an SMA connector. There 
 
 |Component|Arduino pins|Notes|
 |---|---|---|
-|Radio module RX|0 (RX) / 8||
-|Radio module TX|1 (TX) / 9||
+|Radio module RX|0 (default for RX), 1, 2, 3, 4, 8 and 9||
+|Radio module TX|0, 1 (default for TX), 2, 3, 4, 8 and 9||
 |Radio module RESET|7||
 |Radio module DC||Specific header DC-DD|
 |Radio module DD||Specific header DC-DD|
