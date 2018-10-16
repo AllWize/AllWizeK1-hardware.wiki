@@ -1,5 +1,3 @@
-# Allwize K1 Shield v0.1
-
 The Allwize K1 Shield is an Arduino-compatible shield based on the RadioCrafts RC17001HP module. It also has a 40-pin connector compatible with Raspberry Pi latest modules.
 
 * [Components](#components)
